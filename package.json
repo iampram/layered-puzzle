@@ -4,9 +4,8 @@
   "description": "SE Assessment — 4-layer API puzzle solution (Node.js, zero dependencies)",
   "main": "main.js",
   "scripts": {
-    "start":         "node main.js",
-    "test":          "node challenges/algorithm/tests/solver.test.js",
-    "results":       "node capture_results.js"
+    "start": "node main.js",
+    "test":  "node challenges/algorithm/tests/solver.test.js"
   },
   "engines": {
     "node": ">=14"

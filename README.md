@@ -1,7 +1,7 @@
 # SE Assessment — Solution
 
 **Candidate:** Prudhvi Ram Maddina  
-**Email:** prudhvi.maddina@metos.global
+**Email:** maddinaprudhviram@gmail.com
 
 ---
 
