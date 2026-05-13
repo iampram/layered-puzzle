@@ -1,0 +1,200 @@
+SE ASSESSMENT — SOLVED LAYER RESULTS
+Generated    : 2026-05-13T05:59:49.115Z
+API Host     : ca-seassessment-api-dev.happywater-190f264d.northcentralus.azurecontainerapps.io
+Layers saved : 1, 2, 3, 4
+
+════════════════════════════════════════════════════════════════════════════════
+LAYER 1 — Content Hash
+Submission Type : content_hash
+Timestamp       : 2026-05-13T05:59:49.116Z
+Correct         : true
+Submission ID   : 7062b8d7-311f-4c63-ad1e-5306abbb6b67
+════════════════════════════════════════════════════════════════════════════════
+
+── REQUEST ─────────────────────────────────────────────────────────────────
+POST https://ca-seassessment-api-dev.happywater-190f264d.northcentralus.azurecontainerapps.io/api/v1/submit
+
+Request Headers:
+  Content-Type: application/json
+  Authorization: Bearer sa_c849bae3465e63c0dce667546d81e5eec1be5eb7e2c3d167a19d89057040d59c
+  Content-Length: 190
+
+Request Body:
+{
+  "type": "content_hash",
+  "value": "2cc4fd2f6882128d1946e7ba84cadd4bb48b118cd86b0f4748512333c956bba3",
+  "notes": "SHA-256 of 500 records × 256 raw bytes = 128000 bytes concatenated in page order"
+}
+
+── RESPONSE ────────────────────────────────────────────────────────────────
+HTTP 200 OK
+
+Response Headers:
+  content-type: application/json
+  content-security-policy: base-uri 'self'; default-src 'self'; frame-ancestors 'none'; object-src 'none'
+  strict-transport-security: max-age=31536000; includeSubDomains
+  x-frame-options: DENY
+  x-content-type-options: nosniff
+  referrer-policy: no-referrer
+  cross-origin-opener-policy: same-origin
+  cross-origin-embedder-policy: require-corp
+  cross-origin-resource-policy: same-origin
+  content-length: 124
+  date: Wed, 13 May 2026 05:59:45 GMT
+  connection: close
+
+Response Body:
+{
+  "correct": true,
+  "layer": 1,
+  "message": "Correct!",
+  "submission_id": "7062b8d7-311f-4c63-ad1e-5306abbb6b67",
+  "type": "content_hash"
+}
+
+════════════════════════════════════════════════════════════════════════════════
+LAYER 2 — Decrypted Hash
+Submission Type : decrypted_hash
+Timestamp       : 2026-05-13T05:59:49.116Z
+Correct         : true
+Submission ID   : 58623be6-1efd-4c2a-8f4b-471473ac77a7
+════════════════════════════════════════════════════════════════════════════════
+
+── REQUEST ─────────────────────────────────────────────────────────────────
+POST https://ca-seassessment-api-dev.happywater-190f264d.northcentralus.azurecontainerapps.io/api/v1/submit
+
+Request Headers:
+  Content-Type: application/json
+  Authorization: Bearer sa_c849bae3465e63c0dce667546d81e5eec1be5eb7e2c3d167a19d89057040d59c
+  Content-Length: 210
+
+Request Body:
+{
+  "type": "decrypted_hash",
+  "value": "1d829d859de7ccbf86d6ee985ee0993c144d77e305ea66f387cc93ea7d201387",
+  "notes": "SHA-256 of RSA-PKCS1v1.5 decrypted plaintext strings concatenated in original encrypted-array order"
+}
+
+── RESPONSE ────────────────────────────────────────────────────────────────
+HTTP 200 OK
+
+Response Headers:
+  content-type: application/json
+  content-security-policy: base-uri 'self'; default-src 'self'; frame-ancestors 'none'; object-src 'none'
+  strict-transport-security: max-age=31536000; includeSubDomains
+  x-frame-options: DENY
+  x-content-type-options: nosniff
+  referrer-policy: no-referrer
+  cross-origin-opener-policy: same-origin
+  cross-origin-embedder-policy: require-corp
+  cross-origin-resource-policy: same-origin
+  content-length: 126
+  date: Wed, 13 May 2026 05:59:47 GMT
+  connection: close
+
+Response Body:
+{
+  "correct": true,
+  "layer": 2,
+  "message": "Correct!",
+  "submission_id": "58623be6-1efd-4c2a-8f4b-471473ac77a7",
+  "type": "decrypted_hash"
+}
+
+════════════════════════════════════════════════════════════════════════════════
+LAYER 3 — Algorithm Answer
+Submission Type : algorithm_answer
+Timestamp       : 2026-05-13T05:59:49.116Z
+Correct         : true
+Submission ID   : a82bd270-8fa9-42bf-964f-d04e0e6b50ca
+════════════════════════════════════════════════════════════════════════════════
+
+── REQUEST ─────────────────────────────────────────────────────────────────
+POST https://ca-seassessment-api-dev.happywater-190f264d.northcentralus.azurecontainerapps.io/api/v1/submit
+
+Request Headers:
+  Content-Type: application/json
+  Authorization: Bearer sa_c849bae3465e63c0dce667546d81e5eec1be5eb7e2c3d167a19d89057040d59c
+  Content-Length: 243
+
+Request Body:
+{
+  "type": "algorithm_answer",
+  "value": "2d73ee9e3256d75aa40bb7c3998e0afd5b4479ce68fe6371558f891078c1e5d6",
+  "notes": "O(N+K) solver: HashMap(count), HashSet(exists), sorted-array binary-search(range_count) over 50000 jumbo records and 10000 queries"
+}
+
+── RESPONSE ────────────────────────────────────────────────────────────────
+HTTP 200 OK
+
+Response Headers:
+  content-type: application/json
+  content-security-policy: base-uri 'self'; default-src 'self'; frame-ancestors 'none'; object-src 'none'
+  strict-transport-security: max-age=31536000; includeSubDomains
+  x-frame-options: DENY
+  x-content-type-options: nosniff
+  referrer-policy: no-referrer
+  cross-origin-opener-policy: same-origin
+  cross-origin-embedder-policy: require-corp
+  cross-origin-resource-policy: same-origin
+  content-length: 131
+  date: Wed, 13 May 2026 05:59:48 GMT
+  connection: close
+
+Response Body:
+{
+  "correct": true,
+  "layer": null,
+  "message": "Correct!",
+  "submission_id": "a82bd270-8fa9-42bf-964f-d04e0e6b50ca",
+  "type": "algorithm_answer"
+}
+
+════════════════════════════════════════════════════════════════════════════════
+LAYER 4 — Analysis
+Submission Type : analysis
+Timestamp       : 2026-05-13T05:59:49.116Z
+Correct         : true
+Submission ID   : 753d5b1c-8a19-434e-80c7-3740e98a35de
+════════════════════════════════════════════════════════════════════════════════
+
+── REQUEST ─────────────────────────────────────────────────────────────────
+POST https://ca-seassessment-api-dev.happywater-190f264d.northcentralus.azurecontainerapps.io/api/v1/submit
+
+Request Headers:
+  Content-Type: application/json
+  Authorization: Bearer sa_c849bae3465e63c0dce667546d81e5eec1be5eb7e2c3d167a19d89057040d59c
+  Content-Length: 2308
+
+Request Body:
+{
+  "type": "analysis",
+  "value": "Dataset: 500 decrypted records | Fields: endpoint, latency_ms, method, request_bytes, status_code, timestamp, user_segment\n\nendpoint [string n=500]: 10 unique values\n  values: /api/v1/analytics, /api/v1/auth/login, /api/v1/auth/refresh, /api/v1/billing, /api/v1/notifications, /api/v1/orders, /api/v1/products, /api/v1/search, /api/v1/users, /api/v1/webhooks\nlatency_ms [numeric n=500]: min=7 max=4995 mean=2411.5 median=2368\nmethod [string n=500]: 5 unique values\n  values: DELETE, GET, PATCH, POST,",
+  "notes": "Dataset: 500 decrypted records | Fields: endpoint, latency_ms, method, request_bytes, status_code, timestamp, user_segment\n\nendpoint [string n=500]: 10 unique values\n  values: /api/v1/analytics, /api/v1/auth/login, /api/v1/auth/refresh, /api/v1/billing, /api/v1/notifications, /api/v1/orders, /api/v1/products, /api/v1/search, /api/v1/users, /api/v1/webhooks\nlatency_ms [numeric n=500]: min=7 max=4995 mean=2411.5 median=2368\nmethod [string n=500]: 5 unique values\n  values: DELETE, GET, PATCH, POST, PUT\nrequest_bytes [numeric n=500]: min=532 max=65311 mean=32979.2 median=33574\nstatus_code [numeric n=500]: min=200 max=503 mean=370.5 median=401\ntimestamp [string n=500]: 500 unique values\n  top-5: 2026-01-01T05:00:55+00:00(1)  2026-01-01T08:39:12+00:00(1)  2026-01-01T12:50:57+00:00(1)  2026-01-01T17:19:20+00:00(1)  2026-01-02T06:44:20+00:00(1)\nuser_segment [string n=500]: 10 unique values\n  values: enterprise, free-tier, growth, internal, mobile-app, partner, retail, sandbox, trial, web-dashboard\n\nStatus code distribution: {\"200\":35,\"201\":54,\"204\":39,\"301\":36,\"400\":42,\"401\":45,\"403\":41,\"404\":39,\"429\":45,\"500\":45,\"502\":38,\"503\":41}\nMethod distribution: {\"PATCH\":98,\"DELETE\":98,\"POST\":102,\"PUT\":103,\"GET\":99}\nUser segment distribution: {\"retail\":40,\"free-tier\":56,\"web-dashboard\":48,\"partner\":77,\"sandbox\":51,\"internal\":43,\"trial\":49,\"mobile-app\":54,\"enterprise\":46,\"growth\":36}\nTop endpoints: /api/v1/billing(57)  /api/v1/webhooks(57)  /api/v1/orders(55)  /api/v1/analytics(51)  /api/v1/users(51)  /api/v1/notifications(49)  /api/v1/auth/login(47)  /api/v1/products(46)  /api/v1/auth/refresh(44)  /api/v1/search(43)\n\nError rate: 336/500 = 67.2%\nLatency p95=4733 ms  p99=4954 ms"
+}
+
+── RESPONSE ────────────────────────────────────────────────────────────────
+HTTP 200 OK
+
+Response Headers:
+  content-type: application/json
+  content-security-policy: base-uri 'self'; default-src 'self'; frame-ancestors 'none'; object-src 'none'
+  strict-transport-security: max-age=31536000; includeSubDomains
+  x-frame-options: DENY
+  x-content-type-options: nosniff
+  referrer-policy: no-referrer
+  cross-origin-opener-policy: same-origin
+  cross-origin-embedder-policy: require-corp
+  cross-origin-resource-policy: same-origin
+  content-length: 120
+  date: Wed, 13 May 2026 05:59:49 GMT
+  connection: close
+
+Response Body:
+{
+  "correct": true,
+  "layer": 4,
+  "message": "Correct!",
+  "submission_id": "753d5b1c-8a19-434e-80c7-3740e98a35de",
+  "type": "analysis"
+}

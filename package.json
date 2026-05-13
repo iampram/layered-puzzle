@@ -1,0 +1,15 @@
+{
+  "name": "se-assessment-solution",
+  "version": "1.0.0",
+  "description": "SE Assessment — 4-layer API puzzle solution (Node.js, zero dependencies)",
+  "main": "main.js",
+  "scripts": {
+    "start":         "node main.js",
+    "test":          "node challenges/algorithm/tests/solver.test.js",
+    "results":       "node capture_results.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "license": "MIT"
+}
