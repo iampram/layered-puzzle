@@ -8,21 +8,24 @@
 ## Quick Start
 
 ```bash
-# Solve all 4 layers and submit
+# Solve all 4 layers, submit, and write results.txt — all in one run
+node main.js
+
+# Pass key explicitly (overrides environment.js)
 node main.js <API_KEY>
 
-# Dry-run: compute every answer without submitting
-node main.js <API_KEY> --dry-run
+# Dry-run: compute every answer without submitting or writing results.txt
+node main.js --dry-run
+
+# Write results to a custom path
+node main.js --out /tmp/my-results.txt
 
 # Run unit tests (no network, no API key needed)
-node challenges/algorithm/tests/solver.test.js
-
-# Or via npm
-npm start -- <API_KEY>
 npm test
 ```
 
-**Requirements:** Node.js ≥ 14, no external packages (`npm install` is not needed).
+**Requirements:** Node.js ≥ 14, no external packages (`npm install` is not needed).  
+**API key:** stored in `environment.js` (git-ignored) — no need to pass it on every run.
 
 ---
 
@@ -125,11 +128,11 @@ real API exploration patterns.
 ## Repository Layout
 
 ```
-├── main.js                            ← entry point — all 4 layers, --dry-run support
-├── capture_results.js                 ← re-run submissions and write results.txt
+├── main.js                            ← entry point — solves all 4 layers and writes results.txt
 ├── environment.js                     ← API key (git-ignored)
-├── package.json                       ← npm scripts (start, test, results)
+├── package.json                       ← npm scripts (start, test)
 ├── results.txt                        ← full HTTP request/response log for each layer
+├── RATIONALE.md                       ← full solution rationale, trials, bugs, and design decisions
 ├── README.md
 ├── .gitignore
 └── challenges/
@@ -141,18 +144,4 @@ real API exploration patterns.
             └── solver.test.js         ← 17 unit tests (no network, no API key)
 ```
 
----
-
-## Utility Scripts
-
-### Re-capture submission results
-
-Recomputes every answer from the live API and overwrites `results.txt`:
-
-```bash
-node capture_results.js <API_KEY>
-
-# Write to a custom path
-node capture_results.js <API_KEY> --out /tmp/my-results.txt
-```
 
